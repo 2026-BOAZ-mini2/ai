@@ -3,18 +3,20 @@
 실행: python chatbot.py
 """
 import os
+from pathlib import Path
 import chromadb
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 from sentence_transformers import SentenceTransformer
 
-load_dotenv()
+BASE_DIR = Path(__file__).parent
+load_dotenv(BASE_DIR / ".env")
 
 # ── API 키 설정 ───────────────────────────────────────────────────
 GEMINI_API_KEY  = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL    = "gemini-2.0-flash"
-CHROMA_PATH     = "data/chroma"
+GEMINI_MODEL    = "gemini-2.5-flash"
+CHROMA_PATH     = str(BASE_DIR / "data" / "chroma")
 COLLECTION_NAME = "doumi"
 TOP_K = 5
 
