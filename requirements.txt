@@ -1,0 +1,6 @@
+chromadb
+google-genai
+sentence-transformers
+python-dotenv
+tqdm
+requests

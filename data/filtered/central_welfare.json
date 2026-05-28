@@ -1,0 +1,180 @@
+[
+  {
+    "inqNum": "12781",
+    "intrsThemaArray": "정신건강,생활지원,교육",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "아동",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "02-6283-0453",
+    "servDgst": "경계선지능아동에 특화된 자립지원서비스를 제공하여 자립능력을 향상하고, 전문인력 양성을 통해 보호대상아동에게 양질의 맞춤형 서비스를 제공합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003223&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00003223",
+    "servNm": "고난도 보호대상아동 맞춤형 사례관리서비스",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "svcfrstRegTs": "20210903",
+    "_matched_keywords": [
+      "보호대상아동"
+    ]
+  },
+  {
+    "inqNum": "25353",
+    "intrsThemaArray": "생활지원,문화·여가,교육,보호·돌봄",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "아동,청소년",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "129",
+    "servDgst": "방과후 돌봄이 필요한 지역사회 아동의 건전육성을 위하여 보호·교육, 건전한 놀이와 오락의 제공, 보호자와 지역사회의 연계 등 종합적인 복지서비스를 제공합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001107&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00001107",
+    "servNm": "지역아동센터 지원",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "svcfrstRegTs": "20210903",
+    "trgterIndvdlArray": "다문화·탈북민,장애인,저소득,한부모·조손",
+    "_matched_keywords": [
+      "지역아동센터"
+    ]
+  },
+  {
+    "inqNum": "6059",
+    "intrsThemaArray": "생활지원,입양·위탁",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "영유아,아동",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "02-6454-8500",
+    "servDgst": "위기아동 가정보호 및 전문가정위탁 시 양육의 전문성을 갖춘 보호가정에서 전문적인 보호가 이루어질 수 있도록 비용을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005032&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00005032",
+    "servNm": "전문아동보호비 지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "svcfrstRegTs": "20230410",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "inqNum": "21000",
+    "intrsThemaArray": "생활지원,입양·위탁",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "영유아,아동",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "02-6454-8500",
+    "servDgst": "위기아동 가정보호 및 전문가정위탁 사업에 참여하는 가정에 아동 보호에 필요한 물품 구입을 위한 비용을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005033&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00005033",
+    "servNm": "아동용품구입비 지원",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "svcfrstRegTs": "20230414",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "inqNum": "4156",
+    "intrsThemaArray": "신체건강,입양·위탁",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "아동,청소년,청년",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "1577-1406",
+    "servDgst": "가정위탁아동에 대해 상해보험을 가입하여 아동의 보호를 증진하고 위탁가정의 심리적, 경제적 부담을 완화합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003268&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00003268",
+    "servNm": "가정위탁아동 상해보험료 지원",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "svcfrstRegTs": "20210903",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "inqNum": "8642",
+    "intrsThemaArray": "정신건강,입양·위탁,서민금융",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "영유아,아동,청소년,청년",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "1577-1406",
+    "servDgst": "국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동의 심리정서 검사, 치료비를 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00003270",
+    "servNm": "입양·가정위탁아동 심리치료 지원",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "svcfrstRegTs": "20210903",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "inqNum": "564604",
+    "intrsThemaArray": "생활지원",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "청년정책팀",
+    "lifeArray": "청소년,청년",
+    "onapPsbltYn": "Y",
+    "rprsCtadr": "129",
+    "servDgst": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00001175",
+    "servNm": "자립준비청년 자립수당 지급",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "svcfrstRegTs": "20210903",
+    "_matched_keywords": [
+      "자립준비청년"
+    ]
+  },
+  {
+    "inqNum": "58877",
+    "intrsThemaArray": "신체건강,정신건강,생활지원,안전·위기",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "아동보호자립과",
+    "lifeArray": "영유아,아동",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "02-6454-8500",
+    "servDgst": "취약계층 아동에게 맞춤형 통합서비스를 제공하여 아동의 건강한 성장과 발달을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003283&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00003283",
+    "servNm": "아동통합서비스지원(드림스타트사업)",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "svcfrstRegTs": "20210903",
+    "trgterIndvdlArray": "다문화·탈북민,저소득,한부모·조손",
+    "_matched_keywords": [
+      "드림스타트"
+    ]
+  },
+  {
+    "inqNum": "21757",
+    "intrsThemaArray": "생활지원,입양·위탁,보호·돌봄",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "청년정책팀",
+    "lifeArray": "청소년,청년",
+    "onapPsbltYn": "N",
+    "rprsCtadr": "129",
+    "servDgst": "아동복지시설 및 가정위탁보호아동이 퇴소 또는 위탁종료 시 경제적 지원을 통해 안정적인 사회정착을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005445&wlfareInfoReldBztpCd=01",
+    "servId": "WLF00005445",
+    "servNm": "자립준비청년(보호종료아동) 자립정착금 지원",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "svcfrstRegTs": "20240521",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "아동복지시설",
+      "자립준비청년"
+    ]
+  }
+]
