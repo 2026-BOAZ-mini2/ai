@@ -1,1 +1,20 @@
-fastapi==0.136.3
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# LLM
+google-genai>=0.8.0
+
+# LangGraph (Orchestrator)
+langgraph>=0.1.0
+
+# RAG (Search Agent)
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Utilities
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.66.0

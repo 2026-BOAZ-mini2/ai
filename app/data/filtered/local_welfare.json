@@ -1,0 +1,2320 @@
+[
+  {
+    "aplyMtdNm": "방문, 인터넷",
+    "bizChrDeptNm": "경기도 여주시 문화복지국 가족복지과",
+    "ctpvNm": "경기도",
+    "inqNum": "1100",
+    "intrsThemaNmArray": "주거, 입양·위탁, 보호·돌봄",
+    "lastModYmd": "20260212",
+    "lifeNmArray": "아동",
+    "servDgst": "아동복지법 제38조에 근거하여 보호대상 경계선지능아동에게 체계적인 사례관리 및 자립지원 서비스를 제공함으로써 사회 부적응을 예방함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006204&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00006204",
+    "servNm": "고난이도 보호대상아동 맞춤형사례관리",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "_matched_keywords": [
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화, 우편, E-mail",
+    "bizChrDeptNm": "서울특별시 용산구 생활지원국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "2075",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄",
+    "lastModYmd": "20260115",
+    "lifeNmArray": "청년",
+    "servDgst": "용산구 자립준비청년에게 생활보조수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지 향상을 통해 안정적인 사회정착 및 성공적 자립에 기여",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00006199",
+    "servNm": "자립준비청년 생활보조수당 지원",
+    "sggNm": "용산구",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "자립준비청년"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청남도 서천군 행정복지국 인구정책과",
+    "ctpvNm": "충청남도",
+    "inqNum": "1294",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20260115",
+    "lifeNmArray": "영유아, 아동",
+    "servDgst": "가정위탁아동 양육보조금 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003451&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003451",
+    "servNm": "가정위탁보호아동 양육보조금 지원",
+    "sggNm": "서천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 남해군 행정복지국 주민행복과",
+    "ctpvNm": "경상남도",
+    "inqNum": "2702",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20260115",
+    "lifeNmArray": "아동",
+    "servDgst": "요보호아동을 보호, 양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004351&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004351",
+    "servNm": "가정위탁 양육 지원",
+    "sggNm": "남해군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 보건복지국 복지정책과",
+    "ctpvNm": "충청북도",
+    "inqNum": "919",
+    "lastModYmd": "20250822",
+    "servDgst": "아동복지시설 아동들의 정서 함양과 건전한 인격형성을 도모하고 상호 협동심 및 우정을 다지는 계기 마련",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003632&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003632",
+    "servNm": "아동복지시설 꿈나무 예술제",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 하동군 기획행정국 가족정책과",
+    "ctpvNm": "경상남도",
+    "inqNum": "877",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄, 입양·위탁, 주거",
+    "lastModYmd": "20250815",
+    "lifeNmArray": "아동",
+    "servDgst": "〇 가정위탁아동의 건강하고 안전한 양육환경을 조성하기 위하여 \n    가정위탁 아동에대한 양육비 지원 \n○ 지원대상 : 가정위탁아동(위탁보호되는 18세 미만 아동)\n   - 가정위탁 : 보호자가 없거나 보호자로부터 이탈 된 아동의 보호를 위\n                하여 아동복지법이 정하는 기준에 적합한 가정에 일정기간\n                아동을 위탁하는 것\n ○ 사업내용 \n   - 아동1인당 월34만원 ~ 56만원 차등지원\n     (만7세미만 : 34만원, 만7세~12세 : 45만원, 만13세이상 : 56만원)",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005255&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005255",
+    "servNm": "가정위탁아동 양육비 지원",
+    "sggNm": "하동군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "강원특별자치도 영월군 여성가족과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "980",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250814",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "저소득층 위탁아동지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003723&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003723",
+    "servNm": "가정위탁아동지원",
+    "sggNm": "영월군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 진주시 복지여성국 아동보육과",
+    "ctpvNm": "경상남도",
+    "inqNum": "2947",
+    "intrsThemaNmArray": "안전·위기, 서민금융, 입양·위탁",
+    "lastModYmd": "20250814",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "취약계층아동의 보호체계 강화와 아동.청소년의 복지증진 및 역량 강화 활동 지원을 통한 건전한 성장여건 조성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004028&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004028",
+    "servNm": "가정위탁 보호비 지원",
+    "sggNm": "진주시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청북도 영동군 행정관광복지국 가족행복과",
+    "ctpvNm": "충청북도",
+    "inqNum": "1108",
+    "lastModYmd": "20250813",
+    "lifeNmArray": "아동",
+    "servDgst": "지역아동센터에 교재교구비를 지원하여 방과후 돌봄기능 강화",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000358&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000358",
+    "servNm": "지역아동센터 교재교구비 지원",
+    "sggNm": "영동군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "_matched_keywords": [
+      "지역아동센터"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 평창군 행정지원국 가족복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1068",
+    "intrsThemaNmArray": "서민금융, 안전·위기",
+    "lastModYmd": "20250813",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "보호대상아동을 양육을 희망하는 가정에 위탁양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000624&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000624",
+    "servNm": "가정위탁양육지원",
+    "sggNm": "평창군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "인터넷",
+    "bizChrDeptNm": "경상남도 통영시 문화복지교통국 여성가족과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1936",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "지역아동센터 이용 아동 건강 증진",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005423&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005423",
+    "servNm": "지역아동센터 간식비 지원",
+    "sggNm": "통영시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "지역아동센터"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 우편, 전화",
+    "bizChrDeptNm": "서울특별시 서대문구 복지문화체육국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "2519",
+    "intrsThemaNmArray": "보호·돌봄, 서민금융",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년, 청년, 아동",
+    "servDgst": "서대문구 자립준비청년 자립지원(사회첫걸음)수당을 추가 지원함으로써 보다 안정적인 자립을 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004197",
+    "servNm": "서대문구 자립준비청년 자립지원(사회첫걸음)수당",
+    "sggNm": "서대문구",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "자립준비청년"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화",
+    "bizChrDeptNm": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1546",
+    "intrsThemaNmArray": "일자리, 입양·위탁",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "조손가족 손자녀에 대한 학습 및 정서적 지원 확대 등 조손가족 지원강화",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001646&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001646",
+    "servNm": "조손가정 학습지원사업",
+    "sggNm": "서귀포시",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급",
+    "trgterIndvdlNmArray": "저소득, 한부모·조손",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "제주특별자치도 복지가족국 아동보육청소년과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1580",
+    "intrsThemaNmArray": "서민금융, 교육, 입양·위탁",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년",
+    "servDgst": "보호대상아동(가정위탁, 국내입양아동) 중, 대학에 진학한 보호아동애 대하여 대학입학금을 지원\n대학입학준비금을 통하여 아동 양육에 따른 경제적 부담을 경감하고 학업집중을 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001901&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001901",
+    "servNm": "보호대상아동 대학입학준비금 지원",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 보건복지국 복지정책과",
+    "ctpvNm": "충청북도",
+    "inqNum": "778",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "체육대회 출전을 통하여 시설아동 상호간 협동심 고취와 공동체 의식을 함양하고 축구에 재능 있는 아동을 조기 발굴 육성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000184&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000184",
+    "servNm": "아동복지시설 체육대회 출전",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 보건복지국 복지정책과",
+    "ctpvNm": "충청북도",
+    "inqNum": "953",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "어린이날을 맞아 소년소녀가정 및 시설아동 등에게 문화체험의 기회를 제공,  아동들의 사회성을 향상하고 건강하게 성장하는 계기 마련",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003633&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003633",
+    "servNm": "어린이날 행사",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "소년소녀"
+    ]
+  },
+  {
+    "bizChrDeptNm": "서울특별시 강동구 복지가족국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "1106",
+    "intrsThemaNmArray": "서민금융, 주거, 보호·돌봄",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "취약계층 아동(아동생활시설 보호 아동 및 가정위탁 아동)에게 명절 및 어린이날에 위문격려금을 지원하여 바르고 건강한 인재 육성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002230&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002230",
+    "servNm": "취약계층아동 위문격려",
+    "sggNm": "강동구",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "서울특별시 강동구 복지가족국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "1710",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "아동",
+    "servDgst": "요보호아동을 입양한 가정에 입양축하금을 지원하여 국내입양 장려하고 입양아동의 권익과 복지 증진에 기여",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002441&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002441",
+    "servNm": "입양아동 가족지원 (입양축하금)",
+    "sggNm": "강동구",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "서울특별시 도봉구 복지가족국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "1333",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "요보호아동을 보호 양육하기를 희망하는 가정에 위탁 양육하거나 소년 소녀가정의 아동에 대하여 생활보호를 해줌으로써 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002279&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002279",
+    "servNm": "저소득가정 자녀 지원",
+    "sggNm": "도봉구",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 의령군 행정복지국 주민행복과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1779",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "아동",
+    "servDgst": "부모의 사망, 기타사유로 인해 발생된 요보호아동을 위탁하는 가정에 대한 지원으로 아동의 건전한 성장 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003122&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003122",
+    "servNm": "가정위탁아동 양육보조금 지원",
+    "sggNm": "의령군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화",
+    "bizChrDeptNm": "경상남도 합천군 행정복지국 노인아동여성과",
+    "ctpvNm": "경상남도",
+    "inqNum": "893",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250812",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "가정위탁아동의 건전하고 안전한 보호",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000615&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000615",
+    "servNm": "아동가장세대 지원",
+    "sggNm": "합천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "아동가장",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "광주광역시 여성가족국 아동청소년과",
+    "ctpvNm": "광주광역시",
+    "inqNum": "1185",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250807",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "요보호아동을 보호·양육하여 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001519&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001519",
+    "servNm": "아동복지업무추진(가정위탁양육지원)",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화",
+    "bizChrDeptNm": "강원특별자치도 인제군 행정복지국 체육청소년과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "805",
+    "intrsThemaNmArray": "교육, 서민금융, 입양·위탁",
+    "lastModYmd": "20250807",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "소년소녀, 가정위탁 아동 등 요보호아동에게 부가급여 및 양육비를 지원함으로써 건강한 사회 구성원으로의 성장을 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003600&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003600",
+    "servNm": "보호아동생계지원",
+    "sggNm": "인제군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "보호아동",
+      "요보호아동",
+      "아동생계"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "서울특별시 강서구 생활복지국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "2076",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "생계가 어려운 자립준비청년에게 구비로 자립수당을 추가 지급하여 보호 종료 후 경제적 부담을 완화하고, 안정적인 사회정착 및 성공적 자립을 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005489&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005489",
+    "servNm": "강서구 플러스 자립수당",
+    "sggNm": "강서구",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "자립준비청년"
+    ]
+  },
+  {
+    "bizChrDeptNm": "부산광역시 여성가족국 아동청소년과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "3749",
+    "intrsThemaNmArray": "서민금융, 안전·위기, 입양·위탁",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "가정위탁 보호아동 양육수당 지원 jmi",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004410&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004410",
+    "servNm": "가정위탁 아동 양육수당 지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "부산광역시 여성가족국 아동청소년과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "2318",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄, 입양·위탁",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "청소년",
+    "servDgst": "가정위탁아동 등 보호대상아동이 퇴소 후 사회에서 자립하는데 필요한 생활용품 등의 구입비용 지원으로 자립활성화",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000731&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000731",
+    "servNm": "보호종료아동 자립정착금 지원",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "대구광역시 청년여성교육국 교육청소년과",
+    "ctpvNm": "대구광역시",
+    "inqNum": "1869",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "아동",
+    "servDgst": "부모로부터 보호 이탈되어 보하가 필요한 아동이 위탁가정에서 일정기간 안정적으로 보호받을 수 있도록 생계급여 외에 부가급여를 지원하는 사업입니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004007&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004007",
+    "servNm": "가정위탁양육지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "2135",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "조손가정 아동에 대하여 일상생활에 필요한 최소한의 문화활동비(용돈) 보조로 아동의 삶의 질 향상",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002053&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002053",
+    "servNm": "저소득 한부모가족 자립지원(조손가정아동용돈)",
+    "sggNm": "서귀포시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득, 한부모·조손, 장애인",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1662",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250806",
+    "lifeNmArray": "청소년, 노년, 아동, 영유아",
+    "servDgst": "조손가정 실질적인 최저생활보장과 아동의 건강한 성장도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002052&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002052",
+    "servNm": "저소득 한부모가족 자립지원(조손가정수당)",
+    "sggNm": "서귀포시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "한부모·조손, 저소득",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전북특별자치도 완주군 행정복지국 교육아동복지과",
+    "ctpvNm": "전북특별자치도",
+    "inqNum": "1481",
+    "intrsThemaNmArray": "입양·위탁",
+    "lastModYmd": "20250802",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "보호대상아동이 위탁 가정 내에서 건전한 사회인으로 성장하도록 생활 안정 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000489&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000489",
+    "servNm": "보호대상아동 생활안정지원",
+    "sggNm": "완주군",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "기타",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 거제시 안전도시국 건축과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1322",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250801",
+    "servDgst": "청년·신혼부부 이외에도 다양한 사회취약계층(노년층, 소년·소녀가장 등)의 전세보증금 반환사고 예방 및 주거 안정 보장",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005225&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005225",
+    "servNm": "거제시 주택 전세보증금 반환보증료 지원사업",
+    "sggNm": "거제시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년·소녀"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전북특별자치도 전주시 덕진구 여성가족과",
+    "ctpvNm": "전북특별자치도",
+    "inqNum": "1074",
+    "lastModYmd": "20250801",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "문화 활동으로부터 상대적으로 소외된 소년소녀가정 및 가정위탁아동 등을 대상으로 다양한 문화체험을 통해 문화적 소외감 해소 및 활력 충전과 사기진작 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004888&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004888",
+    "servNm": "저소득층 자녀 등 문화체험활동 지원",
+    "sggNm": "전주시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급, 프로그램/서비스(서비스)",
+    "trgterIndvdlNmArray": "한부모·조손, 저소득",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상남도 의령군 행정복지국 주민생활지원과",
+    "ctpvNm": "경상남도",
+    "inqNum": "736",
+    "intrsThemaNmArray": "보호·돌봄, 주거",
+    "lastModYmd": "20250801",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "아동복지시설 재원 아동에 대한 어린이날 위문",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000179&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000179",
+    "servNm": "어린이날 위문",
+    "sggNm": "의령군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "실물바우처",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 함양군 경제복지국 사회복지과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1113",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250801",
+    "lifeNmArray": "아동",
+    "servDgst": "소년소녀가정 및 가정위탁세대의 아동들에게 월동연료비를 보조하여 겨울철 난방에 차질없도록 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004327&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004327",
+    "servNm": "가정위탁세대 아동 월동연료비",
+    "sggNm": "함양군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 함양군 경제복지국 사회복지과",
+    "ctpvNm": "경상남도",
+    "inqNum": "2634",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250801",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁세대에서 보호받는 아동에 대한 양육비를 지원함으로써 가정위탁사업 활성화와 생활비를 보조함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004600&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004600",
+    "servNm": "가정위탁세대 아동 양육비 지원",
+    "sggNm": "함양군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 양산시 문화복지국 아동보육과",
+    "ctpvNm": "경상남도",
+    "inqNum": "971",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250801",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁 및 소년소녀 가정에 양육보조금 지원을 통해 아동건전육성도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000502&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000502",
+    "servNm": "가정보호아동(가정위탁)지원",
+    "sggNm": "양산시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경기도 남양주시 복지국 여성아동과",
+    "ctpvNm": "경기도",
+    "inqNum": "1707",
+    "intrsThemaNmArray": "교육, 서민금융, 입양·위탁",
+    "lastModYmd": "20250731",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "사회의 특별한 보호가 필요한 소년소녀가정 및 가정위탁아동의 학습과 진로에 도움이 될 수 있도록 능력개발비를 지원함으로써 당당한 사회인으로의 육성을 도모하고자 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003557&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003557",
+    "servNm": "가정위탁아동 능력개발비",
+    "sggNm": "남양주시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "전북특별자치도 무주군 행정복지국 사회복지과",
+    "ctpvNm": "전북특별자치도",
+    "inqNum": "793",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250729",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "가정위탁아동 학원비 지급",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000522&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000522",
+    "servNm": "가정위탁아동 학습지원",
+    "sggNm": "무주군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전라남도 장성군 자치행정국 가족행복과",
+    "ctpvNm": "전라남도",
+    "inqNum": "1719",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250725",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "가정위탁보호대상 아동에게 양육지원금을 확대 지원함으로써 아동보호를 증진하고 위탁가정의 심리적,경제적 부담을 완화하고자함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002450&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002450",
+    "servNm": "가정위탁보호아동 양육보조금 확대 지급(군비)",
+    "sggNm": "장성군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "전라남도 보성군 가족행복과",
+    "ctpvNm": "전라남도",
+    "inqNum": "761",
+    "intrsThemaNmArray": "입양·위탁",
+    "lastModYmd": "20250724",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁아동 등 정서적 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002258&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002258",
+    "servNm": "가정위탁아동 등 자립지원",
+    "sggNm": "보성군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "실물바우처",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전라남도 구례군 평생교육과",
+    "ctpvNm": "전라남도",
+    "inqNum": "1232",
+    "lastModYmd": "20250723",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "저소득한부모가족/소년소녀가정·가정위탁아동 생활용품지원를 통한 생계지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000227&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000227",
+    "servNm": "저소득한부모가족/소년소녀가정·가정위탁아동 생활용품지원",
+    "sggNm": "구례군",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급",
+    "trgterIndvdlNmArray": "한부모·조손",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 횡성군 가족복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1120",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250715",
+    "lifeNmArray": "청소년, 아동, 영유아",
+    "servDgst": "보호자가 없거나 보호자로부터 이탈된 아동 등의 권익과 복지를 증진하기 위한 가정을 영구적으로 제공하여\r\n신체적,정신적,사회적으로 건강하게 성장할 수 있도록 지원함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003103&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003103",
+    "servNm": "요보호아동 지원",
+    "sggNm": "횡성군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1858",
+    "intrsThemaNmArray": "서민금융, 교육, 입양·위탁",
+    "lastModYmd": "20250711",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "가정위탁보호 아동의 안정적인 취업을 지원하기 위해 전문지식 함양을 위한 대학진학시 일부 경비를 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004386&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004386",
+    "servNm": "가정위탁아동 대학입학 준비금 지원",
+    "sggNm": "서귀포시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1774",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250711",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁 아동에게 월동대책비, 문화활동비, 학습비를 지원하여 건강한 사회인으로 육성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002054&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002054",
+    "servNm": "저소득아동보호지원(가정위탁아동 등)",
+    "sggNm": "서귀포시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "대구광역시 청년여성교육국 청소년과",
+    "ctpvNm": "대구광역시",
+    "inqNum": "1946",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250711",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "시설보호아동, 가정위탁보호아동, 소년소녀가정 등 불우한 아동과 지역사회 이웃과의 결연으로 물질적, 정신적 지원을 통해 이웃사랑의 사회기풍을 조성하고 불우아동의 건전육성을 도모하기 위함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002577&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002577",
+    "servNm": "결연기관 운영",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "부산광역시 수영구 복지환경국 복지정책과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "1078",
+    "intrsThemaNmArray": "입양·위탁, 보호·돌봄, 주거",
+    "lastModYmd": "20250709",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "관내 요호보아동 및 저소득 취약계층 아동 중 참여희망 아동을 대상으로 정서·문화적 지원 및 지역사회 안전망 구축",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004675&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004675",
+    "servNm": "요보호아동 멘토링 사업",
+    "sggNm": "수영구",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "부산광역시 수영구 복지환경국 복지정책과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "936",
+    "intrsThemaNmArray": "입양·위탁",
+    "lastModYmd": "20250709",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "가정위탁보호아동 연말격려 및 하계수련비 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000951&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000951",
+    "servNm": "불우아동지원",
+    "sggNm": "수영구",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현물지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "인터넷, 방문",
+    "bizChrDeptNm": "부산광역시 남구 복지교육국 가족친화과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "936",
+    "intrsThemaNmArray": "안전·위기, 서민금융, 입양·위탁",
+    "lastModYmd": "20250709",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁 아동에게 수학여행비 및 격려금을 지원함으로써 아동복지 향상",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002533&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002533",
+    "servNm": "아동복지 지원(가정위탁 수학여행 지원)",
+    "sggNm": "남구",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 홍천군 행정복지국 복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1235",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄, 입양·위탁, 주거",
+    "lastModYmd": "20250705",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "가정위탁 종료, 보호연장 종료 등 아동들에게 자립정착금을 지원하여 안정적인 생활 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002858&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002858",
+    "servNm": "가정위탁아동 자립지원(자립정착금)",
+    "sggNm": "홍천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 홍천군 행정복지국 복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1450",
+    "intrsThemaNmArray": "교육, 서민금융, 입양·위탁",
+    "lastModYmd": "20250705",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "시설퇴소 및 가정위탁아동 보호 종결 시 보호아동의 자립정착을 통한 안정적 사회진출 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000583&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000583",
+    "servNm": "보호아동 자립지원정착금 지원",
+    "sggNm": "홍천군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "강원특별자치도 홍천군 행정복지국 복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "849",
+    "intrsThemaNmArray": "입양·위탁, 서민금융, 안전·위기",
+    "lastModYmd": "20250705",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "가정위탁아동의 건전한 성장",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000553&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000553",
+    "servNm": "가정위탁아동지원(지방이양)",
+    "sggNm": "홍천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전라남도 순천시 시민복지국 가족복지과",
+    "ctpvNm": "전라남도",
+    "inqNum": "1293",
+    "intrsThemaNmArray": "교육, 일자리",
+    "lastModYmd": "20250705",
+    "lifeNmArray": "아동",
+    "servDgst": "- 톡톡선생님 운영 : 결혼이주여성 일자리 창출 및 지역아동센터 아동의 기초영어지도",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003636&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003636",
+    "servNm": "다문화가족 안정적 정착 지원",
+    "sggNm": "순천시",
+    "sprtCycNm": "주",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "trgterIndvdlNmArray": "다문화·탈북민",
+    "_matched_keywords": [
+      "지역아동센터"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "전라남도 영암군 관광문화복지국 가족행복과",
+    "ctpvNm": "전라남도",
+    "inqNum": "1314",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250704",
+    "lifeNmArray": "아동",
+    "servDgst": "요보호아동을 보호 양육 가정적인 분위기에서 건전한 사회인으로 자랄수 있도록 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003433&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003433",
+    "servNm": "가정위탁아동 지원",
+    "sggNm": "영암군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상북도 청도군 행정안전복지국 평생보장과",
+    "ctpvNm": "경상북도",
+    "inqNum": "1642",
+    "intrsThemaNmArray": "서민금융, 주거, 보호·돌봄",
+    "lastModYmd": "20250701",
+    "lifeNmArray": "아동",
+    "servDgst": "아동복지시설 이용(보호)아동에 대한 건강검진으로 전염성 질환 예방과 건강한 성장 발달 도모하며, 보호자의 경제적 부담 경감",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001916&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001916",
+    "servNm": "아동복지시설이용아동건강검진비지원사업",
+    "sggNm": "청도군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화",
+    "bizChrDeptNm": "경상남도 산청군 행정복지국 행복나눔과",
+    "ctpvNm": "경상남도",
+    "inqNum": "857",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250701",
+    "lifeNmArray": "아동",
+    "servDgst": "보호대상아동(요보호아동)을 보호 양육하기를 희망하는 가정에 위탁 양육하고 \n가정인적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000541&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000541",
+    "servNm": "가정위탁양육지원",
+    "sggNm": "산청군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "요보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "전라남도 순천시 시민복지국 보육아동과",
+    "ctpvNm": "전라남도",
+    "inqNum": "827",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄, 입양·위탁, 주거",
+    "lastModYmd": "20250701",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁세대 아동 격려금 지원 및 가정위탁, 시설아동의 장기입원의료비 지원으로 소외 아동들의 생활 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003634&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003634",
+    "servNm": "가정위탁세대 아동 및 시설아동 지자체 지원사업",
+    "sggNm": "순천시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급, 현물지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 사천시 행정복지국 여성가족과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1366",
+    "intrsThemaNmArray": "안전·위기, 입양·위탁, 서민금융",
+    "lastModYmd": "20250701",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "보호대상아동(요보호아동)을 보호ㆍ양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000434&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000434",
+    "servNm": "가정위탁아동 지원",
+    "sggNm": "사천시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상북도 울진군 행정복지국 복지정책과",
+    "ctpvNm": "경상북도",
+    "inqNum": "935",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250626",
+    "lifeNmArray": "아동",
+    "servDgst": "요보호아동의 관내 입양 촉진과 건전한 양육지원을 통하여 요보호아동의 권익과 복지를 증진시키는 것을 목적으로 한다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004935&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004935",
+    "servNm": "입양아동의 입학준비금 지원",
+    "sggNm": "울진군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상북도 영주시 문화복지국 아동청소년과",
+    "ctpvNm": "경상북도",
+    "inqNum": "1029",
+    "intrsThemaNmArray": "서민금융, 교육, 입양·위탁",
+    "lastModYmd": "20250626",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁아동 중고교생에게 교통비 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002244&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002244",
+    "servNm": "아동지원사업",
+    "sggNm": "영주시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청북도 증평군 행정복지국 행복돌봄과",
+    "ctpvNm": "충청북도",
+    "inqNum": "1077",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250625",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "태어난 가정에서 양육하기 어려운 아동의 국내 입양을 촉진하고, 요보호아동을 입양한 가정을 지원함으로써 건전한 입양문화 조성 및 입양아동의 권익과 복지증진에 기여",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003105&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003105",
+    "servNm": "입양가정 장려금 지원",
+    "sggNm": "증평군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "강원특별자치도 속초시 경제복지국 교육가족지원과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1385",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250625",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "가정위탁아동 및 소년소녀가정의 건전한 성장을 지원 \n보호대상아동(요보호아동)을 보호.양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003423&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003423",
+    "servNm": "가정위탁양육지원(지방이양)",
+    "sggNm": "속초시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 동해시 행정복지국 가족과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "3565",
+    "intrsThemaNmArray": "서민금융, 안전·위기, 입양·위탁",
+    "lastModYmd": "20250625",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "요보호아동을 보호.양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 하기 위함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003666&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003666",
+    "servNm": "가정위탁양육수당 지원",
+    "sggNm": "동해시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 화천군 주민복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "3812",
+    "intrsThemaNmArray": "서민금융, 안전·위기, 입양·위탁",
+    "lastModYmd": "20250625",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "요보호 아동을 보호,양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄수 있도록 함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003717&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003717",
+    "servNm": "가정위탁아동 양육보조금 지원",
+    "sggNm": "화천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급, 지역화폐",
+    "trgterIndvdlNmArray": "한부모·조손",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "인천광역시 여성가족국 아동정책과",
+    "ctpvNm": "인천광역시",
+    "inqNum": "1090",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "청소년, 아동, 영유아",
+    "servDgst": "가정위탁아동 예체능활동비 지원을 통한 가정위탁아동의 건강한 신체 및 정서 함양 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005344&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005344",
+    "servNm": "가정위탁아동 예체능활동비 지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "인천광역시 여성가족국 아동정책과",
+    "ctpvNm": "인천광역시",
+    "inqNum": "2385",
+    "intrsThemaNmArray": "서민금융, 입양·위탁, 보호·돌봄, 주거",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "가정위탁 양육비 지원을 통한 위탁가정의 양육비 부담경감과 가정위탁아동의 복지증진",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004442&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004442",
+    "servNm": "가정위탁아동 양육비 지원사업",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "인천광역시 여성가족국 아동정책과",
+    "ctpvNm": "인천광역시",
+    "inqNum": "1723",
+    "intrsThemaNmArray": "보호·돌봄, 입양·위탁, 서민금융, 주거",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "가정위탁 보호아동에게 다양한 서비스 제공을 통한 건강한 성장 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000984&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000984",
+    "servNm": "가정위탁아동 진로지원 사업",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 복지보건국 복지정책과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "2022",
+    "intrsThemaNmArray": "입양·위탁, 보호·돌봄, 주거, 서민금융, 교육",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 청소년, 청년",
+    "servDgst": "보호아동의 권리 및 복지증진과 대학교 진학한 보호아동의 학업포기방지와 보호종결 후 독립하여 생활할 수 있는 여건조성으로 건전한 사회인 육성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001847&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001847",
+    "servNm": "보호아동 생활안정 지원",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "한부모·조손",
+    "_matched_keywords": [
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 철원군 주민생활지원실",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1484",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "요보호 아동을 보호, 양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄수 있도록 함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003162&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003162",
+    "servNm": "가정위탁아동 양육지원",
+    "sggNm": "철원군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 삼척시 자치행정국 아동청소년과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1040",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "보호아동의 건전한 육성과 경제적 지원강화",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003845&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003845",
+    "servNm": "보호아동 생활안정 지원",
+    "sggNm": "삼척시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 삼척시 자치행정국 아동청소년과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1098",
+    "intrsThemaNmArray": "안전·위기, 서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동",
+    "servDgst": "보호대상아동의 건강한 성장과 보호에 필요한 급여를 지급하여 경제적 도움을 주고자 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003377&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003377",
+    "servNm": "가정위탁아동 양육지원",
+    "sggNm": "삼척시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 양구군 행정복지국 사회복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1339",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "요보호 아동을 보호,양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄수 있도록 함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003490&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003490",
+    "servNm": "가정위탁아동 양육수당 지원",
+    "sggNm": "양구군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 고성군 행정복지국 교육문화과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1722",
+    "intrsThemaNmArray": "안전·위기, 서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "보호대상아동을 보호,양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003394&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003394",
+    "servNm": "보호아동 생활안정지원(가정위탁아동 양육비 지원)",
+    "sggNm": "고성군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 양양군 교육체육과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1879",
+    "intrsThemaNmArray": "서민금융, 안전·위기, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "청소년, 아동, 영유아",
+    "servDgst": "보호대상아동(요보호아동)을 보호.양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001790&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001790",
+    "servNm": "가정위탁 양육비 지원",
+    "sggNm": "양양군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호아동",
+      "요보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 춘천시 복지국 보육아동과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1145",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁아동 및 소년소녀가정의 보호를 통한 건전한 성장 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003496&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003496",
+    "servNm": "가정위탁아동 양육보조금 지원",
+    "sggNm": "춘천시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "인천광역시 여성가족국 아동정책과",
+    "ctpvNm": "인천광역시",
+    "inqNum": "1079",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "시설보호아동, 가정위탁보호아동, 소년소녀가정 등 불우한 아동과 지역사회 이웃과의 결연으로 물질적, 정신적 지원을 통해 이웃사랑의 사회기풍을 조성하고 불우아동의 건전육성을 도모하기 위함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001250&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001250",
+    "servNm": "결연기관 운영",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 철원군 주민생활지원실",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "729",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250619",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "아동의 건전육성 및 보호아동 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000354&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000354",
+    "servNm": "요보호아동 생활환경개선",
+    "sggNm": "철원군",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급, 현금지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 거창군 경제복지국 행복나눔과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1602",
+    "intrsThemaNmArray": "서민금융, 입양·위탁, 안전·위기",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "가정위탁아동 양육보조금을 지원하여 생활안정 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001719&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001719",
+    "servNm": "가정위탁 보호 지원",
+    "sggNm": "거창군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득, 장애인",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "인터넷, 방문, 전화, 우편",
+    "bizChrDeptNm": "전라남도 진도군 가족행복과",
+    "ctpvNm": "전라남도",
+    "inqNum": "4215",
+    "intrsThemaNmArray": "교육, 서민금융, 입양·위탁",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동",
+    "servDgst": "취약계층 아동에게 맞춤형 통합서비스를 제공하여 아동의 건강한 성장과 발달을 도모하고 공평한 출발기회를 보장함으로써 건강하고 행복한 사회구성원으로 성장할 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003363&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003363",
+    "servNm": "드림스타트 사업",
+    "sggNm": "진도군",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급, 현금지급",
+    "trgterIndvdlNmArray": "다자녀, 다문화·탈북민, 한부모·조손, 저소득",
+    "_matched_keywords": [
+      "드림스타트"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 창녕군 행정복지국 노인여성아동과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1091",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "가정위탁보호아동에게 생활비를 지원하여 아동의 건전한 육성 및 보호를 위함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000242&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000242",
+    "servNm": "가정위탁아동 생활비지원",
+    "sggNm": "창녕군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "대구광역시 청년여성교육국 교육청소년과",
+    "ctpvNm": "대구광역시",
+    "inqNum": "2175",
+    "intrsThemaNmArray": "보호·돌봄, 주거, 서민금융, 안전·위기",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동",
+    "servDgst": "○ 아동복지시설 운영비 및 종사자 인건비 지원으로 시설 입소아동의 건전한 양육환경 제공",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004008&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004008",
+    "servNm": "아동복지시설 운영지원",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "bizChrDeptNm": "서울특별시 중랑구 생활복지국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "1161",
+    "intrsThemaNmArray": "입양·위탁",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "가정위탁아동이 따뜻한 이웃의 정을 느끼고 밝게 성장할 수 있도록 격려품 지원(설,추석,가정의 달,연말",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002794&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002794",
+    "servNm": "가정위탁아동 격려품 지원",
+    "sggNm": "중랑구",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청남도 천안시 동남구 주민복지과",
+    "ctpvNm": "충청남도",
+    "inqNum": "3643",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "조부모와 손자,녀(18세미만)로만 구성된 세대의 실질적인 최저 생활보장과 아동의 건강한 성장 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002009&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002009",
+    "servNm": "조손가정 수당지원",
+    "sggNm": "천안시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "한부모·조손, 저소득",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 전화",
+    "bizChrDeptNm": "경상남도 김해시 복지국 아동청소년과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1139",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동",
+    "servDgst": "가정보호아동에게 보호비를 지원함으로써 자립능력 배양 및 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000308&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000308",
+    "servNm": "가정보호아동 지원 (가정위탁아동 지원)",
+    "sggNm": "김해시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 진천군 복지행정국 가족친화과",
+    "ctpvNm": "충청북도",
+    "inqNum": "2012",
+    "intrsThemaNmArray": "안전·위기, 입양·위탁, 서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동",
+    "servDgst": "보호대상아동(가정위탁, 위기가정아동)에게 긴급하게 물품구입 등의 사항이 생겼을 경우 1인 20만원으로 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001693&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001693",
+    "servNm": "보호대상아동 물품구입비 지원",
+    "sggNm": "진천군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급, 현물지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "보호대상아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "전라남도 여수시 교육복지국 여성가족과",
+    "ctpvNm": "전라남도",
+    "inqNum": "931",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "가출등으로 보호를 필요로 하는 아동을 보호",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000306&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000306",
+    "servNm": "가출.요보호아동지원",
+    "sggNm": "여수시",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급, 기타",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경기도 화성시 시민복지국 아동친화과",
+    "ctpvNm": "경기도",
+    "inqNum": "982",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁 아동에게 생필품비 1인당 5만원 / 연 2회(5,10월) 지급",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003704&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003704",
+    "servNm": "가정위탁아동 생필품비 지원",
+    "sggNm": "화성시",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경기도 구리시 복지문화국 가족복지과",
+    "ctpvNm": "경기도",
+    "inqNum": "993",
+    "intrsThemaNmArray": "서민금융, 입양·위탁, 일자리",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "아동, 청소년",
+    "servDgst": "사회의 특별한 보호가 필요한 소년소녀가정 및 가정위탁아동의 학습과 진로에 도움이 될 수 있도록 능력개발비를 지원함으로써 당당한 사회인으로의 육성을 도모하고자 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000995&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000995",
+    "servNm": "가정위탁아동 능력개발비",
+    "sggNm": "구리시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "부산광역시 북구 복지교육국 생활보장과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "1888",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250614",
+    "servDgst": "저소득계층(노인,한부모,소년소녀가장등 취약세대) 국민건강보험료 및 노인장기요양보험료를 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002646&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002646",
+    "servNm": "취약계층 국민건강보험료 지원",
+    "sggNm": "북구",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "감면",
+    "trgterIndvdlNmArray": "장애인",
+    "_matched_keywords": [
+      "소년소녀"
+    ]
+  },
+  {
+    "bizChrDeptNm": "광주광역시 북구 복지교육국 아동청소년과",
+    "ctpvNm": "광주광역시",
+    "inqNum": "1200",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "청년, 청소년, 영유아, 아동",
+    "servDgst": "가정위탁 아동에게 매월 2만원 자립적립금을 예산 지원하고 대상자 아동이 성인이 되어\n보호종료된 이후 자립을 하는데 필요한 자립적립금을 지급하여 건강한 사회인으로 자립할 수 있도록 하기 위함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001318&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001318",
+    "servNm": "가정위탁아동 자립적립금 지원",
+    "sggNm": "북구",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상남도 사천시 복지환경국 주민복지과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1081",
+    "intrsThemaNmArray": "안전·위기",
+    "lastModYmd": "20250606",
+    "lifeNmArray": "중장년, 노년",
+    "servDgst": "어려운세대(독거노인, 소년소녀가장 세대 등) 밑반찬 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000212&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000212",
+    "servNm": "어려운 세대 밑반찬 지원사업",
+    "sggNm": "사천시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "자원봉사",
+    "trgterIndvdlNmArray": "한부모·조손",
+    "_matched_keywords": [
+      "소년소녀"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "서울특별시 서대문구 복지문화체육국 아동청소년과",
+    "ctpvNm": "서울특별시",
+    "inqNum": "5203",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250605",
+    "lifeNmArray": "영유아, 아동",
+    "servDgst": "보호대상아동을 입양한 가정을 지원하여 국내입양을 활성화하고 보호가 필요한 아동과 지역사회의 결연을 강화코자 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004281&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004281",
+    "servNm": "입양가정 입양장려금 지급",
+    "sggNm": "서대문구",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "장애인",
+    "_matched_keywords": [
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 우편, 전화",
+    "bizChrDeptNm": "전라남도 여성가족정책관",
+    "ctpvNm": "전라남도",
+    "inqNum": "2019",
+    "intrsThemaNmArray": "서민금융, 주거, 보호·돌봄",
+    "lastModYmd": "20250603",
+    "lifeNmArray": "청소년, 청년",
+    "servDgst": "가정위탁 보호 종결 후 자립하여 생활할 수 있도록 아동에게 정착금을 지원하여 주거지 마련 등 정상적인\n사회적응 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001803&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001803",
+    "servNm": "가정위탁종결아동 자립정착금",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 고성군 행정복지국 교육청소년과",
+    "ctpvNm": "경상남도",
+    "inqNum": "2353",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250603",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "가정위탁세대의 보호받는 아동에 대한 보호비를 지원함으로써 가정위탁사업 활성화와 생활비를 보조함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004345&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004345",
+    "servNm": "가정위탁아동보호비",
+    "sggNm": "고성군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상남도 함안군 복지환경국 주민복지과",
+    "ctpvNm": "경상남도",
+    "inqNum": "2942",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250603",
+    "lifeNmArray": "아동, 영유아, 청년, 청소년",
+    "servDgst": "○ 아동을 보호, 양육하기를 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003829&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003829",
+    "servNm": "소년소녀가정 및 가정위탁 양육비",
+    "sggNm": "함안군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경기도 안양시 복지문화국 아동과",
+    "ctpvNm": "경기도",
+    "inqNum": "1106",
+    "intrsThemaNmArray": "입양·위탁",
+    "lastModYmd": "20250603",
+    "lifeNmArray": "청소년, 청년, 영유아, 아동",
+    "servDgst": "가정위탁아동 건전육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001040&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001040",
+    "servNm": "가정위탁 아동지원",
+    "sggNm": "안양시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "부산광역시 부산진구 복지교육국 아동청소년과",
+    "ctpvNm": "부산광역시",
+    "inqNum": "1259",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄",
+    "lastModYmd": "20250531",
+    "lifeNmArray": "청년, 청소년",
+    "servDgst": "부산진구 아동복지시설(아동양육시설, 공동생활가정) 퇴소 아동·청소년에게 전세보증금을 지원하여, 지역사회 구성원으로 자활·자립할 수 있는 기반을 제공하고자 함",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004942&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004942",
+    "servNm": "시설퇴소아동 전세보증금 지원사업",
+    "sggNm": "부산진구",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 증평군 행정복지국 복지지원과",
+    "ctpvNm": "충청북도",
+    "inqNum": "1227",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250531",
+    "servDgst": "저소득계층으로 보험료 부과금액이 최저보험료 이하인 세대로서 만 65세 이상인 노인세대, 장애인세대, 한부모세대, 소년소녀가장세대에게 건강보험료를 지원하여 군민의 건강증진과 복지향상 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003107&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003107",
+    "servNm": "저소득계층 국민건강·장기요양보험료 지원",
+    "sggNm": "증평군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "지역화폐, 기타",
+    "trgterIndvdlNmArray": "장애인, 한부모·조손",
+    "_matched_keywords": [
+      "소년소녀"
+    ]
+  },
+  {
+    "bizChrDeptNm": "울산광역시 복지보훈여성국 복지정책과",
+    "ctpvNm": "울산광역시",
+    "inqNum": "1276",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20250531",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁아동 양육보조금 지원으로 보호대상 아동이  가정적인 분위기에서 건전한 사회인으로 성장될 수 있도록 지원함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001579&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001579",
+    "servNm": "가정위탁아동 양육보조금 지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경기도 이천시 복지환경국 청년아동과",
+    "ctpvNm": "경기도",
+    "inqNum": "777",
+    "lastModYmd": "20250531",
+    "lifeNmArray": "청소년, 아동",
+    "servDgst": "일시적 보호가 필요한 요보호아동 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001302&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001302",
+    "servNm": "요보호아동 긴급 보호비",
+    "sggNm": "이천시",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "충청북도 진천군 복지행정국 주민복지과",
+    "ctpvNm": "충청북도",
+    "inqNum": "914",
+    "lastModYmd": "20250531",
+    "servDgst": "최저 보험료 하한액 이하를 납부하는 저소득 65세이상노인세대, 장애인, 한부모세대, 소년소녀세대 등에 대한 의료보장 및 보험료 지원을\n통한 경제적 경감",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003549&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003549",
+    "servNm": "저소득층 국민건강보험료 및 장기요양보험료지원",
+    "sggNm": "진천군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "소년소녀"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경기도 여성가족국 아동돌봄과",
+    "ctpvNm": "경기도",
+    "inqNum": "1306",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20250114",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁 아동이 가정적인 환경에서 건전한 사회인으로 자라날 수 있도록 양육보조금 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000686&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000686",
+    "servNm": "가정위탁 양육지원",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경기도 여성가족국 아동돌봄과",
+    "ctpvNm": "경기도",
+    "inqNum": "1604",
+    "intrsThemaNmArray": "보호·돌봄, 주거",
+    "lastModYmd": "20250104",
+    "lifeNmArray": "아동",
+    "servDgst": "시설보호아동의 심리정서지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005845&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005845",
+    "servNm": "시설보호아동 마음건강돌봄사업",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "_matched_keywords": [
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 인터넷, 전화, 우편",
+    "bizChrDeptNm": "강원특별자치도 고성군 행정복지국 복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1082",
+    "intrsThemaNmArray": "안전·위기",
+    "lastModYmd": "20240709",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "-저소득가정의 급식이 필요한 아동에게 급식을 제공하여 건강하고 행복한 성장을 목적으로 함.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003395&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003395",
+    "servNm": "보호아동생활안정지원(결식아동급식지원)",
+    "sggNm": "고성군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현물지급",
+    "trgterIndvdlNmArray": "한부모·조손, 저소득",
+    "_matched_keywords": [
+      "보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "경상남도 통영시 문화복지국 여성가족과",
+    "ctpvNm": "경상남도",
+    "inqNum": "3699",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20240628",
+    "lifeNmArray": "영유아, 아동",
+    "servDgst": "○ 보호대상아동(요보호아동)을 보호. 양육하기를 희망하는 가정에 위탁.양육함으로써\n   가정적인 분위기에서 건전한 사회인으로 자랄수 있도록 함.\n○ 보호대상아동 발생시 가정보호를 우선하도록 하며, 특히 2세 미만 영아의 경우 \n   가정보호 우선 실시 필요",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004506&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004506",
+    "servNm": "가정위탁아동양육보조금 지원",
+    "sggNm": "통영시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 원주시 복지국 보육아동과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1066",
+    "intrsThemaNmArray": "서민금융, 안전·위기",
+    "lastModYmd": "20240606",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "보호대상아동을 양육하기 희망하는 가정에 위탁 양육함으로써 가정적인 분위기에서 건전한 사회인으로 자랄 수 있도록 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005310&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005310",
+    "servNm": "가정위탁아동 양육비 지원",
+    "sggNm": "원주시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청남도 천안시 동남구 주민복지과",
+    "ctpvNm": "충청남도",
+    "inqNum": "6682",
+    "intrsThemaNmArray": "서민금융, 교육",
+    "lastModYmd": "20240605",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "아동복지법 제 4조의 규정에 의하여 조부모의 손자,손녀로만 구성된 세대의 실질적인 최저 생활보장과 세대 구성원인 아동의 건강한 성장을 지원하는데 필요한 사항을 규정함을 목적으로 한다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005368&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005368",
+    "servNm": "조손가정양육수당",
+    "sggNm": "천안시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "저소득, 한부모·조손",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "우편, 방문",
+    "bizChrDeptNm": "경기도 여성가족국 가족다문화과",
+    "ctpvNm": "경기도",
+    "inqNum": "1508",
+    "intrsThemaNmArray": "서민금융, 교육",
+    "lastModYmd": "20240531",
+    "lifeNmArray": "청소년",
+    "servDgst": "저소득 조손가족 자녀의 대학입학생활이 순조롭게 정착될 수 있도록  대학 입학(등록)금을 지원하여, 교육기회 제공 및 자립기반 조성",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003470&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003470",
+    "servNm": "조손가정 손자녀 대학신입생 입학금(등록금) 지원",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "trgterIndvdlNmArray": "한부모·조손",
+    "_matched_keywords": [
+      "조손가정"
+    ]
+  },
+  {
+    "aplyMtdNm": "E-mail, 팩스, 방문",
+    "bizChrDeptNm": "제주특별자치도 제주시 복지위생국 주민복지과",
+    "ctpvNm": "제주특별자치도",
+    "inqNum": "1231",
+    "intrsThemaNmArray": "입양·위탁, 서민금융",
+    "lastModYmd": "20240531",
+    "lifeNmArray": "청소년, 청년, 영유아, 아동",
+    "servDgst": "대상 : 가정위탁 보호 중, 보호기간 만료에 따라 가정위탁 보호가 종료되는 아동\n지원근거 : 아동복지법 제38조, 동법 제59조, 시행령 제 38조\n지원내용 : 가정위탁아동의 사회적응을 위한 정착금 지원\n지원기준 : 아동 1인당 15,000천원(2회 분할 지급)\n - 1차 : 10,000천원 / 2차 :  5,000천원 지원\n지원방법 : 지원대상자 계좌로 입금\n지급시기 : 신청 접수일로부터 30일 이내",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001756&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001756",
+    "servNm": "요보호아동 자립지원(가정위탁아동)",
+    "sggNm": "제주시",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동",
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 우편, 전화",
+    "bizChrDeptNm": "전라남도 여성가족정책관",
+    "ctpvNm": "전라남도",
+    "inqNum": "978",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20231027",
+    "lifeNmArray": "청소년, 영유아, 아동",
+    "servDgst": "보호 및 지원이 필요한 저소득층아동의(소년소녀가정 및 가정위탁아동)생활보호 복지 서비스를 제공하고 자립능력\r\n배양 및 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002400&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002400",
+    "servNm": "소년소녀가정 및 위탁아동세대 위로금",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 우편, 전화",
+    "bizChrDeptNm": "전라남도 여성가족정책관",
+    "ctpvNm": "전라남도",
+    "inqNum": "944",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20231027",
+    "lifeNmArray": "청년",
+    "servDgst": "보호 및 지원이 필요한 저소득층아동의(소년소녀가정 및 가정위탁아동)생활보호 복지 서비스를 제공하고 자립능력\n배양 및 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000462&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000462",
+    "servNm": "소년소녀가정 및 위탁아동세대 명절제수비",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "우편, 전화, 방문",
+    "bizChrDeptNm": "전라남도 여성가족정책관",
+    "ctpvNm": "전라남도",
+    "inqNum": "789",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20231027",
+    "lifeNmArray": "청년",
+    "servDgst": "보호 및 지원이 필요한 저소득층아동(소년소녀가정 및 가정위탁아동)의 생활보호 복지 서비스를 제공하고 \n자립능력 배양 및 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002399&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002399",
+    "servNm": "소년소녀가정 및 위탁아동세대 대학입학준비금",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문, 모바일, 우편, 전화",
+    "bizChrDeptNm": "전라남도 여성가족정책관",
+    "ctpvNm": "전라남도",
+    "inqNum": "791",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20231027",
+    "lifeNmArray": "아동, 영유아, 청소년",
+    "servDgst": "보호 및 지원이 필요한 저소득층아동(소년소녀가정 및 가정위탁아동)의 생활보호 복지 서비스를 제공하고 자립능력\n배양 및 건전한 사회인으로 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002398&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002398",
+    "servNm": "소년소녀가정 및 가정위탁아동 양육보조금",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "강원특별자치도 태백시 행정복지국 사회복지과",
+    "ctpvNm": "강원특별자치도",
+    "inqNum": "1268",
+    "intrsThemaNmArray": "서민금융, 입양·위탁",
+    "lastModYmd": "20230623",
+    "lifeNmArray": "아동",
+    "servDgst": "가정위탁아동을 양욱하는데 드는 비용을 보조함으로써 경제적 부담 경감",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003798&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003798",
+    "servNm": "가정위탁아동 양육지원",
+    "sggNm": "태백시",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁",
+      "위탁아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "경상북도 문경시 행정복지국 여성청소년과",
+    "ctpvNm": "경상북도",
+    "inqNum": "923",
+    "intrsThemaNmArray": "보호·돌봄, 주거",
+    "lastModYmd": "20230526",
+    "lifeNmArray": "아동",
+    "servDgst": "아동복지시설 설, 추석 생활자 위문",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004215&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004215",
+    "servNm": "아동복지시설 생활자 위문",
+    "sggNm": "문경시",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현물지급, 기타",
+    "_matched_keywords": [
+      "아동복지시설"
+    ]
+  },
+  {
+    "bizChrDeptNm": "아동청소년과",
+    "ctpvNm": "경상남도",
+    "inqNum": "711",
+    "intrsThemaNmArray": "교육, 주거, 생활지원, 보호·돌봄",
+    "lastModYmd": "20220823",
+    "servDgst": "요보호아동 위문",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002908&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00002908",
+    "servNm": "요보호아동 위문",
+    "sggNm": "-",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "_matched_keywords": [
+      "보호아동",
+      "요보호아동"
+    ]
+  },
+  {
+    "bizChrDeptNm": "아동청소년과",
+    "ctpvNm": "경상남도",
+    "inqNum": "1400",
+    "intrsThemaNmArray": "입양·위탁, 생활지원",
+    "lastModYmd": "20220823",
+    "servDgst": "빈곤아동에게 교육과 복지를 일반아동 수준의 공정한 출발 보장",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001878&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00001878",
+    "servNm": "보호대상아동 자립지원 사업",
+    "sggNm": "-",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "_matched_keywords": [
+      "보호대상아동"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "아동돌봄과",
+    "ctpvNm": "경기도",
+    "inqNum": "2106",
+    "intrsThemaNmArray": "서민금융, 보호·돌봄, 입양·위탁, 교육",
+    "lastModYmd": "20220711",
+    "lifeNmArray": "영유아, 아동, 청소년",
+    "servDgst": "가정위탁 아동의 학습활동에 필요한 교육비 지원으로 경제적 부담을 해소하여 건전한 육성 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000687&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000687",
+    "servNm": "가정위탁 학습활동 지원",
+    "sggNm": "-",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "_matched_keywords": [
+      "가정위탁"
+    ]
+  },
+  {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "가족정책과",
+    "ctpvNm": "울산광역시",
+    "inqNum": "1257",
+    "intrsThemaNmArray": "입양·위탁, 문화·여가, 안전·위기",
+    "lastModYmd": "20220711",
+    "lifeNmArray": "아동",
+    "servDgst": "문화상품권 지원을 통해 아동복지증진 도모",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000906&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00000906",
+    "servNm": "소년소녀가정 및 가정위탁아동 문화활동 지원",
+    "sggNm": "동구",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현물지급",
+    "trgterIndvdlNmArray": "저소득",
+    "_matched_keywords": [
+      "소년소녀",
+      "가정위탁",
+      "위탁아동"
+    ]
+  }
+]
